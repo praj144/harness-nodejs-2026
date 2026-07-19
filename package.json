@@ -1,0 +1,9 @@
+{
+  "name": "harness-nodejs-demo",
+  "version": "1.0.0",
+  "description": "Simple NodeJS frontend app for Harness CI/CD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  }
+}

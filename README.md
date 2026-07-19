@@ -1,1 +1,3 @@
-# harness-nodejs-2026
+# Harness NodeJS Demo
+
+Simple frontend application for Harness CI/CD learning.
